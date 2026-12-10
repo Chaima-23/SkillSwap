@@ -1,0 +1,17 @@
+SKILLSWAP - PLATEFORME LARAVEL (backend + base de données MySQL)
+
+1. Démarrer Laragon (Apache + MySQL). La base "skillswap" doit exister (vide).
+2. Dans le dossier du projet :
+     composer install            (seulement si le dossier vendor est absent)
+     php artisan migrate:fresh --seed
+     php artisan serve
+3. Ouvrir http://127.0.0.1:8000
+
+COMPTES DE TEST (mot de passe : password)
+  Administrateur (le seul, créé par le seeder) : admin@skillswap.tn
+  Étudiants : sara@, yassine@, amal@, omar@, nour@, rami@  (@skillswap.tn)
+  La page de connexion est la même pour tous : chacun est redirigé vers son espace.
+
+ATTENTION : migrate:fresh --seed supprime puis recrée les tables de la base "skillswap".
+
+TESTS AUTOMATIQUES (25 tests) :  php vendor/bin/phpunit
